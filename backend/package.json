@@ -6,17 +6,17 @@
     "./*": "./*.ts"
   },
   "dependencies": {
-    "@googleapis/calendar": "^20.0.1",
-    "@neondatabase/serverless": "^1.1.0",
+    "@googleapis/calendar": "^20.2.0",
+    "@neondatabase/serverless": "^1.2.2",
     "@trng/shared": "workspace:*",
-    "cp-sat-wasm": "2.0.1",
+    "cp-sat-wasm": "2.2.0",
     "exceljs": "4.4.0"
   },
   "devDependencies": {
-    "@types/react": "^19"
+    "@types/react": "^19.3.3"
   },
   "peerDependencies": {
-    "next": "16.3.7",
-    "react": "19.2.8"
+    "next": "16.4.6",
+    "react": "19.3.1"
   }
 }
