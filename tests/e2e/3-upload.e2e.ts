@@ -5,10 +5,10 @@ test("a clerk uploads a photo, reviews the draft, fixes a block and adds it to t
   await signIn(page);
   await page.getByRole("link", { name: "Upload" }).click();
   await page.waitForLoadState("networkidle"); // let the page hydrate before choosing a file
-  await expect(page.locator('input[type="file"]')).toBeDisabled();
+  await expect(page.locator('input[type="file"]')).toHaveCount(0); // hidden until a company is chosen
+  await page.getByLabel(/Which company's training programme/).selectOption("Archer");
+  await expect(page.locator('input[type="file"]')).toBeDisabled(); // classification not confirmed yet
   await page.getByLabel(/within security classification requirements/).check();
-  await expect(page.locator('input[type="file"]')).toBeDisabled(); // no company chosen yet
-  await page.getByLabel("Company").selectOption("Archer");
   await page.locator('input[type="file"]').setInputFiles(PHOTO);
 
   await expect(page.getByText("Read archer-week.png: Archer: 3 blocks")).toBeVisible();
