@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/choonyongchan/BattalionTrainingProgramme/actions/workflows/ci.yml"><img src="https://github.com/choonyongchan/BattalionTrainingProgramme/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://codecov.io/gh/choonyongchan/BattalionTrainingProgramme"><img src="https://codecov.io/gh/choonyongchan/BattalionTrainingProgramme/graph/badge.svg" alt="codecov"></a>
+  <a href="https://github.com/40SAR-Data-Team/BattalionTrainingProgramme/actions/workflows/ci.yml"><img src="https://github.com/40SAR-Data-Team/BattalionTrainingProgramme/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/40SAR-Data-Team/BattalionTrainingProgramme"><img src="https://codecov.io/gh/40SAR-Data-Team/BattalionTrainingProgramme/graph/badge.svg" alt="Coverage"></a>
 </p>
 
 # User Guide
